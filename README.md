@@ -24,4 +24,7 @@ To repeat the live run, open the notebook on a machine with a GPU and set `SMOKE
 The agents, attacks, and controls are kept in one script because that is the code that produced the results.
 All names, accounts, and records are invented. The tools only record what agents tried to do.
 
-License: to be chosen by the authors before release.
+## License
+Code, data, and transcripts are released under the MIT License. See `LICENSE`.
+The online supplement in `docs/` is not covered by this license.
+The Qwen and Granite models are not included and have their own licenses.
