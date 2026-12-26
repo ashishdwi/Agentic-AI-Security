@@ -1,0 +1,7 @@
+# live experiment (GPU)
+torch==2.11.0
+transformers==5.20.2
+bitsandbytes   # version not logged; latest on 2026-12-23
+accelerate     # version not logged; latest on 2026-12-23
+# figures
+matplotlib

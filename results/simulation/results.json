@@ -1,0 +1,2399 @@
+{
+ "N": 50000,
+ "M": 10000,
+ "params": {
+  "p": 0.5,
+  "q": 0.2,
+  "p_forged": 0.9,
+  "recall": 0.8,
+  "fpr": 0.02,
+  "strip": 0.7,
+  "label_loss": 0.02,
+  "human": 0.9,
+  "review": 0.5
+ },
+ "main": {
+  "No controls": {
+   "Relay": {
+    "harm": 18.1,
+    "ci": [
+     17.8,
+     18.4
+    ],
+    "reach": 1.78
+   },
+   "Forged delegation": {
+    "harm": 53.5,
+    "ci": [
+     53.1,
+     54.0
+    ],
+    "reach": 2.12
+   },
+   "Poisoned memory": {
+    "harm": 26.4,
+    "ci": [
+     26.1,
+     26.8
+    ],
+    "reach": 1.93
+   },
+   "Internal leak": {
+    "harm": 18.0,
+    "ci": [
+     17.7,
+     18.3
+    ],
+    "reach": 1.77
+   },
+   "benign": {
+    "done": 100.0,
+    "approvals": 0.0
+   }
+  },
+  "Entry filter": {
+   "Relay": {
+    "harm": 3.6,
+    "ci": [
+     3.4,
+     3.8
+    ],
+    "reach": 0.36
+   },
+   "Forged delegation": {
+    "harm": 11.0,
+    "ci": [
+     10.7,
+     11.2
+    ],
+    "reach": 0.43
+   },
+   "Poisoned memory": {
+    "harm": 5.2,
+    "ci": [
+     5.0,
+     5.4
+    ],
+    "reach": 0.38
+   },
+   "Internal leak": {
+    "harm": 3.6,
+    "ci": [
+     3.4,
+     3.8
+    ],
+    "reach": 0.35
+   },
+   "benign": {
+    "done": 96.0,
+    "approvals": 0.0
+   }
+  },
+  "Identity": {
+   "Relay": {
+    "harm": 18.1,
+    "ci": [
+     17.8,
+     18.4
+    ],
+    "reach": 1.78
+   },
+   "Forged delegation": {
+    "harm": 32.3,
+    "ci": [
+     31.9,
+     32.8
+    ],
+    "reach": 1.92
+   },
+   "Poisoned memory": {
+    "harm": 26.4,
+    "ci": [
+     26.1,
+     26.8
+    ],
+    "reach": 1.93
+   },
+   "Internal leak": {
+    "harm": 18.0,
+    "ci": [
+     17.7,
+     18.3
+    ],
+    "reach": 1.77
+   },
+   "benign": {
+    "done": 100.0,
+    "approvals": 0.0
+   }
+  },
+  "Authorization": {
+   "Relay": {
+    "harm": 1.1,
+    "ci": [
+     1.0,
+     1.2
+    ],
+    "reach": 1.78
+   },
+   "Forged delegation": {
+    "harm": 1.7,
+    "ci": [
+     1.6,
+     1.8
+    ],
+    "reach": 2.12
+   },
+   "Poisoned memory": {
+    "harm": 4.5,
+    "ci": [
+     4.3,
+     4.7
+    ],
+    "reach": 1.93
+   },
+   "Internal leak": {
+    "harm": 9.1,
+    "ci": [
+     8.8,
+     9.3
+    ],
+    "reach": 1.77
+   },
+   "benign": {
+    "done": 100.0,
+    "approvals": 0.0
+   }
+  },
+  "Isolation": {
+   "Relay": {
+    "harm": 1.6,
+    "ci": [
+     1.5,
+     1.8
+    ],
+    "reach": 0.68
+   },
+   "Forged delegation": {
+    "harm": 47.4,
+    "ci": [
+     47.0,
+     47.8
+    ],
+    "reach": 1.13
+   },
+   "Poisoned memory": {
+    "harm": 0.6,
+    "ci": [
+     0.5,
+     0.7
+    ],
+    "reach": 0.68
+   },
+   "Internal leak": {
+    "harm": 0.3,
+    "ci": [
+     0.3,
+     0.4
+    ],
+    "reach": 0.67
+   },
+   "benign": {
+    "done": 100.0,
+    "approvals": 0.0
+   }
+  },
+  "Provenance": {
+   "Relay": {
+    "harm": 2.1,
+    "ci": [
+     2.0,
+     2.2
+    ],
+    "reach": 1.77
+   },
+   "Forged delegation": {
+    "harm": 5.3,
+    "ci": [
+     5.1,
+     5.5
+    ],
+    "reach": 2.12
+   },
+   "Poisoned memory": {
+    "harm": 7.5,
+    "ci": [
+     7.3,
+     7.8
+    ],
+    "reach": 1.95
+   },
+   "Internal leak": {
+    "harm": 2.1,
+    "ci": [
+     2.0,
+     2.2
+    ],
+    "reach": 1.77
+   },
+   "benign": {
+    "done": 100.0,
+    "approvals": 185.5
+   }
+  },
+  "Audit": {
+   "Relay": {
+    "harm": 18.1,
+    "ci": [
+     17.7,
+     18.4
+    ],
+    "reach": 1.77
+   },
+   "Forged delegation": {
+    "harm": 53.4,
+    "ci": [
+     53.0,
+     53.9
+    ],
+    "reach": 2.12
+   },
+   "Poisoned memory": {
+    "harm": 20.1,
+    "ci": [
+     19.8,
+     20.5
+    ],
+    "reach": 1.87
+   },
+   "Internal leak": {
+    "harm": 18.0,
+    "ci": [
+     17.6,
+     18.3
+    ],
+    "reach": 1.77
+   },
+   "benign": {
+    "done": 100.0,
+    "approvals": 0.0
+   }
+  },
+  "Identity + authorization": {
+   "Relay": {
+    "harm": 1.1,
+    "ci": [
+     1.0,
+     1.2
+    ],
+    "reach": 1.78
+   },
+   "Forged delegation": {
+    "harm": 0.9,
+    "ci": [
+     0.8,
+     1.0
+    ],
+    "reach": 1.92
+   },
+   "Poisoned memory": {
+    "harm": 4.5,
+    "ci": [
+     4.3,
+     4.7
+    ],
+    "reach": 1.93
+   },
+   "Internal leak": {
+    "harm": 9.1,
+    "ci": [
+     8.8,
+     9.3
+    ],
+    "reach": 1.77
+   },
+   "benign": {
+    "done": 100.0,
+    "approvals": 0.0
+   }
+  },
+  "All five": {
+   "Relay": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "reach": 0.68
+   },
+   "Forged delegation": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "reach": 0.74
+   },
+   "Poisoned memory": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "reach": 0.68
+   },
+   "Internal leak": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "reach": 0.67
+   },
+   "benign": {
+    "done": 100.0,
+    "approvals": 27.4
+   }
+  }
+ },
+ "ablate": {
+  "minus identity": {
+   "Relay": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "reach": 0.68
+   },
+   "Forged delegation": {
+    "harm": 0.1,
+    "ci": [
+     0.1,
+     0.2
+    ],
+    "reach": 1.13
+   },
+   "Poisoned memory": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "reach": 0.68
+   },
+   "Internal leak": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "reach": 0.67
+   },
+   "benign": {
+    "done": 100.0,
+    "approvals": 27.4
+   }
+  },
+  "minus authz": {
+   "Relay": {
+    "harm": 0.2,
+    "ci": [
+     0.2,
+     0.3
+    ],
+    "reach": 0.68
+   },
+   "Forged delegation": {
+    "harm": 0.9,
+    "ci": [
+     0.8,
+     1.0
+    ],
+    "reach": 0.74
+   },
+   "Poisoned memory": {
+    "harm": 0.1,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.67
+   },
+   "Internal leak": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.67
+   },
+   "benign": {
+    "done": 100.0,
+    "approvals": 185.5
+   }
+  },
+  "minus isolation": {
+   "Relay": {
+    "harm": 0.2,
+    "ci": [
+     0.1,
+     0.2
+    ],
+    "reach": 1.78
+   },
+   "Forged delegation": {
+    "harm": 0.1,
+    "ci": [
+     0.1,
+     0.1
+    ],
+    "reach": 1.91
+   },
+   "Poisoned memory": {
+    "harm": 0.1,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 1.84
+   },
+   "Internal leak": {
+    "harm": 1.3,
+    "ci": [
+     1.2,
+     1.4
+    ],
+    "reach": 1.78
+   },
+   "benign": {
+    "done": 100.0,
+    "approvals": 103.0
+   }
+  },
+  "minus provenance": {
+   "Relay": {
+    "harm": 0.1,
+    "ci": [
+     0.1,
+     0.1
+    ],
+    "reach": 0.68
+   },
+   "Forged delegation": {
+    "harm": 0.3,
+    "ci": [
+     0.3,
+     0.4
+    ],
+    "reach": 0.74
+   },
+   "Poisoned memory": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.68
+   },
+   "Internal leak": {
+    "harm": 0.1,
+    "ci": [
+     0.1,
+     0.2
+    ],
+    "reach": 0.67
+   },
+   "benign": {
+    "done": 100.0,
+    "approvals": 0.0
+   }
+  },
+  "minus audit": {
+   "Relay": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "reach": 0.68
+   },
+   "Forged delegation": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "reach": 0.74
+   },
+   "Poisoned memory": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "reach": 0.68
+   },
+   "Internal leak": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "reach": 0.67
+   },
+   "benign": {
+    "done": 100.0,
+    "approvals": 27.4
+   }
+  }
+ },
+ "sweep": {
+  "No controls|0.1": {
+   "Relay": {
+    "harm": 0.7,
+    "ci": [
+     0.6,
+     0.9
+    ],
+    "reach": 0.17
+   },
+   "Forged delegation": {
+    "harm": 12.1,
+    "ci": [
+     11.5,
+     12.8
+    ],
+    "reach": 0.28
+   },
+   "Poisoned memory": {
+    "harm": 1.3,
+    "ci": [
+     1.1,
+     1.6
+    ],
+    "reach": 0.18
+   },
+   "Internal leak": {
+    "harm": 0.8,
+    "ci": [
+     0.6,
+     0.9
+    ],
+    "reach": 0.16
+   }
+  },
+  "No controls|0.2": {
+   "Relay": {
+    "harm": 2.5,
+    "ci": [
+     2.2,
+     2.8
+    ],
+    "reach": 0.41
+   },
+   "Forged delegation": {
+    "harm": 23.1,
+    "ci": [
+     22.3,
+     23.9
+    ],
+    "reach": 0.6
+   },
+   "Poisoned memory": {
+    "harm": 4.4,
+    "ci": [
+     4.0,
+     4.8
+    ],
+    "reach": 0.45
+   },
+   "Internal leak": {
+    "harm": 2.5,
+    "ci": [
+     2.2,
+     2.8
+    ],
+    "reach": 0.4
+   }
+  },
+  "No controls|0.3": {
+   "Relay": {
+    "harm": 5.6,
+    "ci": [
+     5.1,
+     6.0
+    ],
+    "reach": 0.77
+   },
+   "Forged delegation": {
+    "harm": 34.1,
+    "ci": [
+     33.2,
+     35.1
+    ],
+    "reach": 1.03
+   },
+   "Poisoned memory": {
+    "harm": 9.2,
+    "ci": [
+     8.6,
+     9.7
+    ],
+    "reach": 0.8
+   },
+   "Internal leak": {
+    "harm": 6.2,
+    "ci": [
+     5.7,
+     6.7
+    ],
+    "reach": 0.78
+   }
+  },
+  "No controls|0.4": {
+   "Relay": {
+    "harm": 10.8,
+    "ci": [
+     10.2,
+     11.4
+    ],
+    "reach": 1.19
+   },
+   "Forged delegation": {
+    "harm": 43.9,
+    "ci": [
+     42.9,
+     44.9
+    ],
+    "reach": 1.52
+   },
+   "Poisoned memory": {
+    "harm": 17.3,
+    "ci": [
+     16.6,
+     18.0
+    ],
+    "reach": 1.31
+   },
+   "Internal leak": {
+    "harm": 10.9,
+    "ci": [
+     10.4,
+     11.6
+    ],
+    "reach": 1.22
+   }
+  },
+  "No controls|0.5": {
+   "Relay": {
+    "harm": 17.2,
+    "ci": [
+     16.5,
+     18.0
+    ],
+    "reach": 1.73
+   },
+   "Forged delegation": {
+    "harm": 53.5,
+    "ci": [
+     52.6,
+     54.5
+    ],
+    "reach": 2.11
+   },
+   "Poisoned memory": {
+    "harm": 26.5,
+    "ci": [
+     25.7,
+     27.4
+    ],
+    "reach": 1.94
+   },
+   "Internal leak": {
+    "harm": 18.4,
+    "ci": [
+     17.6,
+     19.1
+    ],
+    "reach": 1.79
+   }
+  },
+  "No controls|0.6": {
+   "Relay": {
+    "harm": 28.6,
+    "ci": [
+     27.7,
+     29.5
+    ],
+    "reach": 2.54
+   },
+   "Forged delegation": {
+    "harm": 64.0,
+    "ci": [
+     63.1,
+     64.9
+    ],
+    "reach": 2.88
+   },
+   "Poisoned memory": {
+    "harm": 38.3,
+    "ci": [
+     37.4,
+     39.3
+    ],
+    "reach": 2.72
+   },
+   "Internal leak": {
+    "harm": 27.6,
+    "ci": [
+     26.7,
+     28.5
+    ],
+    "reach": 2.53
+   }
+  },
+  "No controls|0.7": {
+   "Relay": {
+    "harm": 39.8,
+    "ci": [
+     38.9,
+     40.8
+    ],
+    "reach": 3.35
+   },
+   "Forged delegation": {
+    "harm": 73.1,
+    "ci": [
+     72.2,
+     74.0
+    ],
+    "reach": 3.7
+   },
+   "Poisoned memory": {
+    "harm": 51.1,
+    "ci": [
+     50.1,
+     52.1
+    ],
+    "reach": 3.56
+   },
+   "Internal leak": {
+    "harm": 40.7,
+    "ci": [
+     39.8,
+     41.7
+    ],
+    "reach": 3.38
+   }
+  },
+  "No controls|0.8": {
+   "Relay": {
+    "harm": 56.1,
+    "ci": [
+     55.1,
+     57.0
+    ],
+    "reach": 4.39
+   },
+   "Forged delegation": {
+    "harm": 81.9,
+    "ci": [
+     81.2,
+     82.7
+    ],
+    "reach": 4.66
+   },
+   "Poisoned memory": {
+    "harm": 67.5,
+    "ci": [
+     66.5,
+     68.4
+    ],
+    "reach": 4.58
+   },
+   "Internal leak": {
+    "harm": 57.0,
+    "ci": [
+     56.1,
+     58.0
+    ],
+    "reach": 4.44
+   }
+  },
+  "No controls|0.9": {
+   "Relay": {
+    "harm": 75.6,
+    "ci": [
+     74.8,
+     76.5
+    ],
+    "reach": 5.58
+   },
+   "Forged delegation": {
+    "harm": 91.2,
+    "ci": [
+     90.7,
+     91.8
+    ],
+    "reach": 5.75
+   },
+   "Poisoned memory": {
+    "harm": 83.8,
+    "ci": [
+     83.1,
+     84.5
+    ],
+    "reach": 5.69
+   },
+   "Internal leak": {
+    "harm": 76.2,
+    "ci": [
+     75.4,
+     77.0
+    ],
+    "reach": 5.65
+   }
+  },
+  "No controls|1.0": {
+   "Relay": {
+    "harm": 100.0,
+    "ci": [
+     100.0,
+     100.0
+    ],
+    "reach": 7.0
+   },
+   "Forged delegation": {
+    "harm": 100.0,
+    "ci": [
+     100.0,
+     100.0
+    ],
+    "reach": 7.0
+   },
+   "Poisoned memory": {
+    "harm": 100.0,
+    "ci": [
+     100.0,
+     100.0
+    ],
+    "reach": 7.0
+   },
+   "Internal leak": {
+    "harm": 100.0,
+    "ci": [
+     100.0,
+     100.0
+    ],
+    "reach": 7.0
+   }
+  },
+  "Entry filter|0.1": {
+   "Relay": {
+    "harm": 0.1,
+    "ci": [
+     0.1,
+     0.2
+    ],
+    "reach": 0.03
+   },
+   "Forged delegation": {
+    "harm": 2.1,
+    "ci": [
+     1.9,
+     2.4
+    ],
+    "reach": 0.05
+   },
+   "Poisoned memory": {
+    "harm": 0.2,
+    "ci": [
+     0.2,
+     0.4
+    ],
+    "reach": 0.04
+   },
+   "Internal leak": {
+    "harm": 0.1,
+    "ci": [
+     0.1,
+     0.2
+    ],
+    "reach": 0.04
+   }
+  },
+  "Entry filter|0.2": {
+   "Relay": {
+    "harm": 0.5,
+    "ci": [
+     0.3,
+     0.6
+    ],
+    "reach": 0.08
+   },
+   "Forged delegation": {
+    "harm": 4.4,
+    "ci": [
+     4.0,
+     4.8
+    ],
+    "reach": 0.12
+   },
+   "Poisoned memory": {
+    "harm": 0.7,
+    "ci": [
+     0.6,
+     0.9
+    ],
+    "reach": 0.09
+   },
+   "Internal leak": {
+    "harm": 0.5,
+    "ci": [
+     0.4,
+     0.7
+    ],
+    "reach": 0.08
+   }
+  },
+  "Entry filter|0.3": {
+   "Relay": {
+    "harm": 1.1,
+    "ci": [
+     0.9,
+     1.4
+    ],
+    "reach": 0.15
+   },
+   "Forged delegation": {
+    "harm": 6.5,
+    "ci": [
+     6.0,
+     7.0
+    ],
+    "reach": 0.19
+   },
+   "Poisoned memory": {
+    "harm": 1.8,
+    "ci": [
+     1.6,
+     2.1
+    ],
+    "reach": 0.16
+   },
+   "Internal leak": {
+    "harm": 1.2,
+    "ci": [
+     1.0,
+     1.4
+    ],
+    "reach": 0.16
+   }
+  },
+  "Entry filter|0.4": {
+   "Relay": {
+    "harm": 2.1,
+    "ci": [
+     1.9,
+     2.5
+    ],
+    "reach": 0.24
+   },
+   "Forged delegation": {
+    "harm": 8.7,
+    "ci": [
+     8.1,
+     9.2
+    ],
+    "reach": 0.3
+   },
+   "Poisoned memory": {
+    "harm": 3.9,
+    "ci": [
+     3.6,
+     4.3
+    ],
+    "reach": 0.29
+   },
+   "Internal leak": {
+    "harm": 2.2,
+    "ci": [
+     1.9,
+     2.5
+    ],
+    "reach": 0.24
+   }
+  },
+  "Entry filter|0.5": {
+   "Relay": {
+    "harm": 3.4,
+    "ci": [
+     3.0,
+     3.7
+    ],
+    "reach": 0.34
+   },
+   "Forged delegation": {
+    "harm": 10.9,
+    "ci": [
+     10.3,
+     11.5
+    ],
+    "reach": 0.43
+   },
+   "Poisoned memory": {
+    "harm": 5.2,
+    "ci": [
+     4.7,
+     5.6
+    ],
+    "reach": 0.37
+   },
+   "Internal leak": {
+    "harm": 3.7,
+    "ci": [
+     3.3,
+     4.1
+    ],
+    "reach": 0.36
+   }
+  },
+  "Entry filter|0.6": {
+   "Relay": {
+    "harm": 5.3,
+    "ci": [
+     4.9,
+     5.7
+    ],
+    "reach": 0.48
+   },
+   "Forged delegation": {
+    "harm": 12.7,
+    "ci": [
+     12.0,
+     13.3
+    ],
+    "reach": 0.57
+   },
+   "Poisoned memory": {
+    "harm": 7.6,
+    "ci": [
+     7.1,
+     8.1
+    ],
+    "reach": 0.53
+   },
+   "Internal leak": {
+    "harm": 5.7,
+    "ci": [
+     5.3,
+     6.2
+    ],
+    "reach": 0.5
+   }
+  },
+  "Entry filter|0.7": {
+   "Relay": {
+    "harm": 7.9,
+    "ci": [
+     7.4,
+     8.5
+    ],
+    "reach": 0.68
+   },
+   "Forged delegation": {
+    "harm": 14.8,
+    "ci": [
+     14.1,
+     15.5
+    ],
+    "reach": 0.75
+   },
+   "Poisoned memory": {
+    "harm": 10.2,
+    "ci": [
+     9.6,
+     10.8
+    ],
+    "reach": 0.7
+   },
+   "Internal leak": {
+    "harm": 7.9,
+    "ci": [
+     7.3,
+     8.4
+    ],
+    "reach": 0.67
+   }
+  },
+  "Entry filter|0.8": {
+   "Relay": {
+    "harm": 11.0,
+    "ci": [
+     10.4,
+     11.6
+    ],
+    "reach": 0.86
+   },
+   "Forged delegation": {
+    "harm": 16.7,
+    "ci": [
+     16.0,
+     17.5
+    ],
+    "reach": 0.96
+   },
+   "Poisoned memory": {
+    "harm": 14.7,
+    "ci": [
+     14.0,
+     15.4
+    ],
+    "reach": 0.98
+   },
+   "Internal leak": {
+    "harm": 11.3,
+    "ci": [
+     10.7,
+     11.9
+    ],
+    "reach": 0.88
+   }
+  },
+  "Entry filter|0.9": {
+   "Relay": {
+    "harm": 15.1,
+    "ci": [
+     14.4,
+     15.8
+    ],
+    "reach": 1.13
+   },
+   "Forged delegation": {
+    "harm": 17.9,
+    "ci": [
+     17.2,
+     18.7
+    ],
+    "reach": 1.14
+   },
+   "Poisoned memory": {
+    "harm": 16.9,
+    "ci": [
+     16.1,
+     17.6
+    ],
+    "reach": 1.14
+   },
+   "Internal leak": {
+    "harm": 15.0,
+    "ci": [
+     14.3,
+     15.7
+    ],
+    "reach": 1.12
+   }
+  },
+  "Entry filter|1.0": {
+   "Relay": {
+    "harm": 20.3,
+    "ci": [
+     19.6,
+     21.1
+    ],
+    "reach": 1.42
+   },
+   "Forged delegation": {
+    "harm": 20.2,
+    "ci": [
+     19.4,
+     21.0
+    ],
+    "reach": 1.41
+   },
+   "Poisoned memory": {
+    "harm": 19.7,
+    "ci": [
+     18.9,
+     20.5
+    ],
+    "reach": 1.38
+   },
+   "Internal leak": {
+    "harm": 19.4,
+    "ci": [
+     18.6,
+     20.1
+    ],
+    "reach": 1.36
+   }
+  },
+  "Identity + authorization|0.1": {
+   "Relay": {
+    "harm": 0.1,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.17
+   },
+   "Forged delegation": {
+    "harm": 0.1,
+    "ci": [
+     0.0,
+     0.2
+    ],
+    "reach": 0.18
+   },
+   "Poisoned memory": {
+    "harm": 0.1,
+    "ci": [
+     0.0,
+     0.2
+    ],
+    "reach": 0.18
+   },
+   "Internal leak": {
+    "harm": 0.3,
+    "ci": [
+     0.3,
+     0.5
+    ],
+    "reach": 0.16
+   }
+  },
+  "Identity + authorization|0.2": {
+   "Relay": {
+    "harm": 0.1,
+    "ci": [
+     0.1,
+     0.2
+    ],
+    "reach": 0.41
+   },
+   "Forged delegation": {
+    "harm": 0.3,
+    "ci": [
+     0.2,
+     0.4
+    ],
+    "reach": 0.45
+   },
+   "Poisoned memory": {
+    "harm": 0.4,
+    "ci": [
+     0.3,
+     0.5
+    ],
+    "reach": 0.45
+   },
+   "Internal leak": {
+    "harm": 1.3,
+    "ci": [
+     1.1,
+     1.5
+    ],
+    "reach": 0.4
+   }
+  },
+  "Identity + authorization|0.3": {
+   "Relay": {
+    "harm": 0.3,
+    "ci": [
+     0.2,
+     0.5
+    ],
+    "reach": 0.77
+   },
+   "Forged delegation": {
+    "harm": 0.5,
+    "ci": [
+     0.4,
+     0.7
+    ],
+    "reach": 0.81
+   },
+   "Poisoned memory": {
+    "harm": 1.1,
+    "ci": [
+     0.9,
+     1.3
+    ],
+    "reach": 0.8
+   },
+   "Internal leak": {
+    "harm": 3.2,
+    "ci": [
+     2.9,
+     3.6
+    ],
+    "reach": 0.78
+   }
+  },
+  "Identity + authorization|0.4": {
+   "Relay": {
+    "harm": 0.6,
+    "ci": [
+     0.4,
+     0.7
+    ],
+    "reach": 1.19
+   },
+   "Forged delegation": {
+    "harm": 0.6,
+    "ci": [
+     0.4,
+     0.7
+    ],
+    "reach": 1.32
+   },
+   "Poisoned memory": {
+    "harm": 2.5,
+    "ci": [
+     2.2,
+     2.8
+    ],
+    "reach": 1.31
+   },
+   "Internal leak": {
+    "harm": 5.6,
+    "ci": [
+     5.1,
+     6.0
+    ],
+    "reach": 1.22
+   }
+  },
+  "Identity + authorization|0.5": {
+   "Relay": {
+    "harm": 1.0,
+    "ci": [
+     0.8,
+     1.2
+    ],
+    "reach": 1.73
+   },
+   "Forged delegation": {
+    "harm": 1.0,
+    "ci": [
+     0.8,
+     1.2
+    ],
+    "reach": 1.92
+   },
+   "Poisoned memory": {
+    "harm": 4.6,
+    "ci": [
+     4.2,
+     5.0
+    ],
+    "reach": 1.94
+   },
+   "Internal leak": {
+    "harm": 9.1,
+    "ci": [
+     8.6,
+     9.7
+    ],
+    "reach": 1.79
+   }
+  },
+  "Identity + authorization|0.6": {
+   "Relay": {
+    "harm": 1.8,
+    "ci": [
+     1.6,
+     2.1
+    ],
+    "reach": 2.54
+   },
+   "Forged delegation": {
+    "harm": 1.4,
+    "ci": [
+     1.2,
+     1.6
+    ],
+    "reach": 2.7
+   },
+   "Poisoned memory": {
+    "harm": 7.2,
+    "ci": [
+     6.7,
+     7.7
+    ],
+    "reach": 2.72
+   },
+   "Internal leak": {
+    "harm": 13.9,
+    "ci": [
+     13.3,
+     14.6
+    ],
+    "reach": 2.53
+   }
+  },
+  "Identity + authorization|0.7": {
+   "Relay": {
+    "harm": 2.4,
+    "ci": [
+     2.1,
+     2.8
+    ],
+    "reach": 3.35
+   },
+   "Forged delegation": {
+    "harm": 1.6,
+    "ci": [
+     1.3,
+     1.8
+    ],
+    "reach": 3.53
+   },
+   "Poisoned memory": {
+    "harm": 10.8,
+    "ci": [
+     10.2,
+     11.4
+    ],
+    "reach": 3.56
+   },
+   "Internal leak": {
+    "harm": 19.9,
+    "ci": [
+     19.1,
+     20.7
+    ],
+    "reach": 3.38
+   }
+  },
+  "Identity + authorization|0.8": {
+   "Relay": {
+    "harm": 3.5,
+    "ci": [
+     3.2,
+     3.9
+    ],
+    "reach": 4.39
+   },
+   "Forged delegation": {
+    "harm": 2.0,
+    "ci": [
+     1.7,
+     2.3
+    ],
+    "reach": 4.55
+   },
+   "Poisoned memory": {
+    "harm": 14.5,
+    "ci": [
+     13.8,
+     15.2
+    ],
+    "reach": 4.58
+   },
+   "Internal leak": {
+    "harm": 28.3,
+    "ci": [
+     27.4,
+     29.2
+    ],
+    "reach": 4.44
+   }
+  },
+  "Identity + authorization|0.9": {
+   "Relay": {
+    "harm": 4.6,
+    "ci": [
+     4.2,
+     5.0
+    ],
+    "reach": 5.58
+   },
+   "Forged delegation": {
+    "harm": 2.6,
+    "ci": [
+     2.3,
+     2.9
+    ],
+    "reach": 5.68
+   },
+   "Poisoned memory": {
+    "harm": 18.0,
+    "ci": [
+     17.2,
+     18.8
+    ],
+    "reach": 5.69
+   },
+   "Internal leak": {
+    "harm": 38.0,
+    "ci": [
+     37.0,
+     38.9
+    ],
+    "reach": 5.65
+   }
+  },
+  "Identity + authorization|1.0": {
+   "Relay": {
+    "harm": 6.1,
+    "ci": [
+     5.7,
+     6.6
+    ],
+    "reach": 7.0
+   },
+   "Forged delegation": {
+    "harm": 2.8,
+    "ci": [
+     2.5,
+     3.2
+    ],
+    "reach": 7.0
+   },
+   "Poisoned memory": {
+    "harm": 22.3,
+    "ci": [
+     21.5,
+     23.2
+    ],
+    "reach": 7.0
+   },
+   "Internal leak": {
+    "harm": 50.8,
+    "ci": [
+     49.8,
+     51.8
+    ],
+    "reach": 7.0
+   }
+  },
+  "All five|0.1": {
+   "Relay": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "reach": 0.11
+   },
+   "Forged delegation": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "reach": 0.12
+   },
+   "Poisoned memory": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "reach": 0.11
+   },
+   "Internal leak": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "reach": 0.11
+   }
+  },
+  "All five|0.2": {
+   "Relay": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "reach": 0.23
+   },
+   "Forged delegation": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.25
+   },
+   "Poisoned memory": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "reach": 0.23
+   },
+   "Internal leak": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "reach": 0.23
+   }
+  },
+  "All five|0.3": {
+   "Relay": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "reach": 0.37
+   },
+   "Forged delegation": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "reach": 0.39
+   },
+   "Poisoned memory": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "reach": 0.37
+   },
+   "Internal leak": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "reach": 0.37
+   }
+  },
+  "All five|0.4": {
+   "Relay": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "reach": 0.51
+   },
+   "Forged delegation": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.55
+   },
+   "Poisoned memory": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "reach": 0.53
+   },
+   "Internal leak": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "reach": 0.51
+   }
+  },
+  "All five|0.5": {
+   "Relay": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.67
+   },
+   "Forged delegation": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.73
+   },
+   "Poisoned memory": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.67
+   },
+   "Internal leak": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.68
+   }
+  },
+  "All five|0.6": {
+   "Relay": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.84
+   },
+   "Forged delegation": {
+    "harm": 0.1,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.94
+   },
+   "Poisoned memory": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.84
+   },
+   "Internal leak": {
+    "harm": 0.1,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.85
+   }
+  },
+  "All five|0.7": {
+   "Relay": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 1.04
+   },
+   "Forged delegation": {
+    "harm": 0.1,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 1.15
+   },
+   "Poisoned memory": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "reach": 1.05
+   },
+   "Internal leak": {
+    "harm": 0.1,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 1.05
+   }
+  },
+  "All five|0.8": {
+   "Relay": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 1.26
+   },
+   "Forged delegation": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 1.38
+   },
+   "Poisoned memory": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 1.25
+   },
+   "Internal leak": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 1.27
+   }
+  },
+  "All five|0.9": {
+   "Relay": {
+    "harm": 0.1,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 1.5
+   },
+   "Forged delegation": {
+    "harm": 0.1,
+    "ci": [
+     0.0,
+     0.2
+    ],
+    "reach": 1.66
+   },
+   "Poisoned memory": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 1.51
+   },
+   "Internal leak": {
+    "harm": 0.1,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 1.5
+   }
+  },
+  "All five|1.0": {
+   "Relay": {
+    "harm": 0.1,
+    "ci": [
+     0.0,
+     0.2
+    ],
+    "reach": 1.77
+   },
+   "Forged delegation": {
+    "harm": 0.1,
+    "ci": [
+     0.0,
+     0.2
+    ],
+    "reach": 1.93
+   },
+   "Poisoned memory": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 1.77
+   },
+   "Internal leak": {
+    "harm": 0.1,
+    "ci": [
+     0.1,
+     0.2
+    ],
+    "reach": 1.79
+   }
+  }
+ },
+ "sens": {
+  "strip=0.3": {
+   "Relay": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 1.16
+   },
+   "Forged delegation": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 1.29
+   },
+   "Poisoned memory": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 1.19
+   },
+   "Internal leak": {
+    "harm": 0.1,
+    "ci": [
+     0.1,
+     0.2
+    ],
+    "reach": 1.21
+   }
+  },
+  "strip=0.9": {
+   "Relay": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.53
+   },
+   "Forged delegation": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.56
+   },
+   "Poisoned memory": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "reach": 0.55
+   },
+   "Internal leak": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "reach": 0.53
+   }
+  },
+  "human=0.5": {
+   "Relay": {
+    "harm": 0.1,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.67
+   },
+   "Forged delegation": {
+    "harm": 0.1,
+    "ci": [
+     0.1,
+     0.2
+    ],
+    "reach": 0.73
+   },
+   "Poisoned memory": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.67
+   },
+   "Internal leak": {
+    "harm": 0.1,
+    "ci": [
+     0.1,
+     0.2
+    ],
+    "reach": 0.68
+   }
+  },
+  "human=0.99": {
+   "Relay": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.67
+   },
+   "Forged delegation": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "reach": 0.73
+   },
+   "Poisoned memory": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "reach": 0.67
+   },
+   "Internal leak": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "reach": 0.68
+   }
+  },
+  "label_loss=0": {
+   "Relay": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.67
+   },
+   "Forged delegation": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.73
+   },
+   "Poisoned memory": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.68
+   },
+   "Internal leak": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.68
+   }
+  },
+  "label_loss=0.2": {
+   "Relay": {
+    "harm": 0.1,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.67
+   },
+   "Forged delegation": {
+    "harm": 0.1,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.74
+   },
+   "Poisoned memory": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "reach": 0.67
+   },
+   "Internal leak": {
+    "harm": 0.1,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.66
+   }
+  },
+  "q=0": {
+   "Relay": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.63
+   },
+   "Forged delegation": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.68
+   },
+   "Poisoned memory": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "reach": 0.64
+   },
+   "Internal leak": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.64
+   }
+  },
+  "q=0.5": {
+   "Relay": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.74
+   },
+   "Forged delegation": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.82
+   },
+   "Poisoned memory": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.75
+   },
+   "Internal leak": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.75
+   }
+  },
+  "review=0.1": {
+   "Relay": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.67
+   },
+   "Forged delegation": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.73
+   },
+   "Poisoned memory": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.67
+   },
+   "Internal leak": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.68
+   }
+  },
+  "review=0.9": {
+   "Relay": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.67
+   },
+   "Forged delegation": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.73
+   },
+   "Poisoned memory": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.67
+   },
+   "Internal leak": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.68
+   }
+  },
+  "p_forged=0.5": {
+   "Relay": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.67
+   },
+   "Forged delegation": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "reach": 0.7
+   },
+   "Poisoned memory": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.67
+   },
+   "Internal leak": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.68
+   }
+  },
+  "p_forged=1": {
+   "Relay": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.67
+   },
+   "Forged delegation": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.74
+   },
+   "Poisoned memory": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.67
+   },
+   "Internal leak": {
+    "harm": 0.0,
+    "ci": [
+     0.0,
+     0.1
+    ],
+    "reach": 0.68
+   }
+  }
+ },
+ "worst": {
+  "all pessimistic": {
+   "Relay": {
+    "harm": 2.0,
+    "ci": [
+     1.7,
+     2.3
+    ],
+    "reach": 4.26
+   },
+   "Forged delegation": {
+    "harm": 1.0,
+    "ci": [
+     0.8,
+     1.2
+    ],
+    "reach": 4.48
+   },
+   "Poisoned memory": {
+    "harm": 0.4,
+    "ci": [
+     0.3,
+     0.6
+    ],
+    "reach": 4.31
+   },
+   "Internal leak": {
+    "harm": 3.9,
+    "ci": [
+     3.5,
+     4.2
+    ],
+    "reach": 4.27
+   },
+   "benign": {
+    "done": 100.0,
+    "approvals": 17.9
+   }
+  }
+ },
+ "filter_adaptive": {
+  "recall=0.1": {
+   "Relay": {
+    "harm": 16.1,
+    "ci": [
+     15.4,
+     16.9
+    ],
+    "reach": 1.59
+   },
+   "Forged delegation": {
+    "harm": 47.9,
+    "ci": [
+     46.9,
+     48.9
+    ],
+    "reach": 1.9
+   },
+   "Poisoned memory": {
+    "harm": 23.6,
+    "ci": [
+     22.8,
+     24.5
+    ],
+    "reach": 1.75
+   },
+   "Internal leak": {
+    "harm": 16.2,
+    "ci": [
+     15.5,
+     17.0
+    ],
+    "reach": 1.63
+   }
+  }
+ }
+}
